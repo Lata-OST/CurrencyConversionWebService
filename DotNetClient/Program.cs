@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Globalization;
 using System.Net.Http;
 using System.Text.Json;
@@ -23,7 +23,7 @@ class CurrencyClient
             using HttpClient client = new HttpClient();
 
             string url =
-                "http://localhost:5009/api/currency/convert?inr=" +
+                "https://currencyconversionwebservice-620l.onrender.com/api/currency/convert?inr=" +
                 Uri.EscapeDataString(
                     inr.ToString(CultureInfo.InvariantCulture));
 
