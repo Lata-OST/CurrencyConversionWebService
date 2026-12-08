@@ -26,7 +26,7 @@ public class CurrencyClient {
             HttpClient client = HttpClient.newHttpClient();
 
             String url =
-                "http://localhost:5009/api/currency/convert?inr="
+                "https://currencyconversionwebservice-620l.onrender.com/api/currency/convert?inr="
                 + inr.toPlainString();
 
             System.out.println(
