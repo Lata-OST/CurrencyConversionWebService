@@ -1,0 +1,11 @@
+@CurrencyWebService_HostAddress = http://localhost:5200
+
+GET {{CurrencyWebService_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{CurrencyWebService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

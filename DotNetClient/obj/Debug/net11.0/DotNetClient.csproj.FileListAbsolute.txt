@@ -1,0 +1,16 @@
+F:\CurrencyConversion\DotNetClient\bin\Debug\net11.0\DotNetClient.exe
+F:\CurrencyConversion\DotNetClient\bin\Debug\net11.0\DotNetClient.deps.json
+F:\CurrencyConversion\DotNetClient\bin\Debug\net11.0\DotNetClient.runtimeconfig.json
+F:\CurrencyConversion\DotNetClient\bin\Debug\net11.0\DotNetClient.runtimeconfig.dev.json
+F:\CurrencyConversion\DotNetClient\bin\Debug\net11.0\DotNetClient.dll
+F:\CurrencyConversion\DotNetClient\bin\Debug\net11.0\DotNetClient.pdb
+F:\CurrencyConversion\DotNetClient\obj\Debug\net11.0\DotNetClient.GeneratedMSBuildEditorConfig.editorconfig
+F:\CurrencyConversion\DotNetClient\obj\Debug\net11.0\DotNetClient.AssemblyInfoInputs.cache
+F:\CurrencyConversion\DotNetClient\obj\Debug\net11.0\DotNetClient.AssemblyInfo.cs
+F:\CurrencyConversion\DotNetClient\obj\Debug\net11.0\DotNetClient.csproj.CoreCompileInputs.cache
+F:\CurrencyConversion\DotNetClient\obj\Debug\net11.0\DotNetClient.dll
+F:\CurrencyConversion\DotNetClient\obj\Debug\net11.0\refint\DotNetClient.dll
+F:\CurrencyConversion\DotNetClient\obj\Debug\net11.0\DotNetClient.pdb
+F:\CurrencyConversion\DotNetClient\obj\Debug\net11.0\DotNetClient.genruntimeconfig.cache
+F:\CurrencyConversion\DotNetClient\obj\Debug\net11.0\ref\DotNetClient.dll
+F:\CurrencyConversion\DotNetClient\obj\Debug\net11.0\DotNetCl.347CAC94.Up2Date
